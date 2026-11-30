@@ -24,12 +24,12 @@
 </style>
 <g clip-path="url(#frame)">
 <rect width="1000" height="350" fill="url(#page)"/>
-<circle class="mote" cx="16.6" cy="231.9" r="1.7" fill="#d9f5e8" style="animation-delay:-2.49s" filter="url(#glow)"/>
-<circle class="mote" cx="967.3" cy="286.0" r="1.2" fill="#d9f5e8" style="animation-delay:-1.82s" filter="url(#glow)"/>
-<circle class="mote" cx="974.8" cy="226.6" r="1.7" fill="#d9f5e8" style="animation-delay:-7.86s" filter="url(#glow)"/>
-<circle class="mote" cx="979.0" cy="328.4" r="1.4" fill="#d9f5e8" style="animation-delay:-0.04s" filter="url(#glow)"/>
-<circle class="mote" cx="958.5" cy="226.0" r="1.4" fill="#d9f5e8" style="animation-delay:-8.49s" filter="url(#glow)"/>
-<circle class="mote" cx="983.3" cy="235.9" r="1.5" fill="#d9f5e8" style="animation-delay:-4.53s" filter="url(#glow)"/>
+<circle class="mote" cx="947.2" cy="234.2" r="1.5" fill="#d9f5e8" style="animation-delay:-6.47s" filter="url(#glow)"/>
+<circle class="mote" cx="950.9" cy="345.7" r="1.4" fill="#d9f5e8" style="animation-delay:-7.59s" filter="url(#glow)"/>
+<circle class="mote" cx="980.6" cy="233.6" r="1.5" fill="#d9f5e8" style="animation-delay:-1.44s" filter="url(#glow)"/>
+<circle class="mote" cx="971.6" cy="329.0" r="1.9" fill="#d9f5e8" style="animation-delay:-4.77s" filter="url(#glow)"/>
+<circle class="mote" cx="967.1" cy="335.0" r="1.3" fill="#d9f5e8" style="animation-delay:-6.31s" filter="url(#glow)"/>
+<circle class="mote" cx="950.9" cy="265.2" r="1.8" fill="#d9f5e8" style="animation-delay:-6.16s" filter="url(#glow)"/>
 <g class="fade">
 <text x="500" y="58" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-style="italic" letter-spacing="2" fill="#f1ecff" filter="url(#glow)">Flowers Left Behind</text>
 <text x="500" y="84" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="11" letter-spacing="5" fill="#c9b8e8">· ONE BLOOM FOR EVERY DAY ON THE ROAD ·</text>
@@ -411,8 +411,9 @@
 <circle cx="896.2" cy="226" r="2.0" fill="#141c30" opacity="0.5"><title>2026-11-27</title></circle>
 <circle cx="896.2" cy="242" r="2.0" fill="#141c30" opacity="0.5"><title>2026-11-28</title></circle>
 <circle cx="912.4" cy="146" r="2.0" fill="#141c30" opacity="0.5"><title>2026-11-29</title></circle>
+<circle cx="912.4" cy="162" r="2.0" fill="#141c30" opacity="0.5"><title>2026-11-30</title></circle>
 <line x1="70" y1="266" x2="930" y2="266" stroke="#2b2c55" stroke-width="1"/>
-<text x="250" y="302" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-style="italic" fill="#f1ecff" filter="url(#glow)">1,648</text><text x="250" y="324" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="10" letter-spacing="3" fill="#c9b8e8" opacity="0.9">BLOOMS, LAST 12 MONTHS</text>
+<text x="250" y="302" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-style="italic" fill="#f1ecff" filter="url(#glow)">1,618</text><text x="250" y="324" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="10" letter-spacing="3" fill="#c9b8e8" opacity="0.9">BLOOMS, LAST 12 MONTHS</text>
 <text x="500" y="302" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-style="italic" fill="#f1ecff" filter="url(#glow)">0</text><text x="500" y="324" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="10" letter-spacing="3" fill="#c9b8e8" opacity="0.9">CURRENT STREAK</text>
 <text x="750" y="302" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-style="italic" fill="#f1ecff" filter="url(#glow)">18</text><text x="750" y="324" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="10" letter-spacing="3" fill="#c9b8e8" opacity="0.9">LONGEST STREAK</text>
 </g>
